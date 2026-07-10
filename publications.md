@@ -4,6 +4,8 @@
 
 <!--- Published --->
 
+1. Caro G., Carrasco, E., J. D., Urra, B. A., Rojo, E., Castro, L., Bravo, M., Pinto, V. A., Stepanova, M., Godoy, A., Ovalle, E., Denardini, C. M., Chen, S. S. (2026). Performance Analysis of Five Magnetometers for Geomagnetic Monitoring. *Sensors*
+
 1. Laranja, S. R., Fejer, B. G., Denardini, C. M., Scherliess, L., Resende, L. C. A., Chen, S. S., & Picanço, G. A. S. (2026). Ionospheric vertical plasma drifts over South America: Long-term multi-instrument observations and TIEGCM and WACCM-X evaluations. *Journal of Geophysical Research: Space Physics*, 131, e2026JA035206. *https://doi.org/10.1029/2026JA035206*
 
 1. Guizelli, L. M., Denardini, C. M., Moro, J., Resende, L. C. A., Chen, S. S., & Nyassor, P. K. (2026). Assessing magnetic fluctuations effects in the South American sector in relation to global variations using Ksa index, Kp index, and hybrid formats during quiet times across the seasons of the 2020 solar minimum. *Journal of Geophysical Research: Space Physics*, 131, e2025JA034354. *https://doi.org/10.1029/2025JA034354*
