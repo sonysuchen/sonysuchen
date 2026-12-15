@@ -4,7 +4,7 @@
 
 <!--- Published --->
 
-1. Santos, A. M., Souza, J. R., Batista, I. S., Bravo, M., Brum, C. G. M., Sobral, J. H. A., Chen, S. S., Sá, R., Resende, L. C. A., Moro, J., Jauer, P. R., Da Silva, L. A., Medeiros, D., Nogueira, P. A. B., Kherani, E. A., Andrioli, V. F., Abdu, M. A., Adeniran, G. S., de Jesus, R., Pimenta, A. A., Yang, G., de Souza, F. A. Equatorial F‐Region Responses to the Main Phase of the 10 May 2024 Geomagnetic Storm Over the South American Sector: Observations and Model Simulations. *Journal of Geophysical Research: Space Physics*, 131, e2026JA035071. *https://doi.org/10.1029/2026ja035071*
+1. Santos, A. M., Souza, J. R., Batista, I. S., Bravo, M., Brum, C. G. M., Sobral, J. H. A., Chen, S. S., Sá, R., Resende, L. C. A., Moro, J., Jauer, P. R., Da Silva, L. A., Medeiros, D., Nogueira, P. A. B., Kherani, E. A., Andrioli, V. F., Abdu, M. A., Adeniran, G. S., de Jesus, R., Pimenta, A. A., Yang, G., de Souza, F. A. (2026). Equatorial F‐Region Responses to the Main Phase of the 10 May 2024 Geomagnetic Storm Over the South American Sector: Observations and Model Simulations. *Journal of Geophysical Research: Space Physics*, 131, e2026JA035071. *https://doi.org/10.1029/2026ja035071*
 
 1. Caro, G., Carrasco, E., Peña, J. D., Urra, B., Rojo, E., Castro, L., Bravo, M., Pinto, V., Stepanova, M., Godoy, A., Ovalle, E., Denardini, C. M., & Chen, S. S. (2026). Performance Analysis of Five Magnetometers for Geomagnetic Monitoring. *Sensors*, 26(15), 4700. *https://doi.org/10.3390/s26154700*
 
