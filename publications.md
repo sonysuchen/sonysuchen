@@ -4,7 +4,9 @@
 
 <!--- Published --->
 
-1. Caro G., Carrasco, E., J. D., Urra, B. A., Rojo, E., Castro, L., Bravo, M., Pinto, V. A., Stepanova, M., Godoy, A., Ovalle, E., Denardini, C. M., Chen, S. S. (2026). Performance Analysis of Five Magnetometers for Geomagnetic Monitoring. *Sensors*
+1. Santos, A. M., Souza, J. R., Batista, I. S., Bravo, M., Brum, C. G. M., Sobral, J. H. A., Chen, S. S., Sá, R., Resende, L. C. A., Moro, J. et al. Equatorial F‐Region Responses to the Main Phase of the 10 May 2024 Geomagnetic Storm Over the South American Sector: Observations and Model Simulations. *Journal of Geophysical Research: Space Physics*, . *https://doi.org/10.1029/2026ja035071*
+
+1. Caro, G., Carrasco, E., Peña, J. D., Urra, B., Rojo, E., Castro, L., Bravo, M., Pinto, V., Stepanova, M., Godoy, A., Ovalle, E., Denardini, C. M., & Chen, S. S. (2026). Performance Analysis of Five Magnetometers for Geomagnetic Monitoring. *Sensors*, 26(15), 4700. *https://doi.org/10.3390/s26154700*
 
 1. Laranja, S. R., Fejer, B. G., Denardini, C. M., Scherliess, L., Resende, L. C. A., Chen, S. S., & Picanço, G. A. S. (2026). Ionospheric vertical plasma drifts over South America: Long-term multi-instrument observations and TIEGCM and WACCM-X evaluations. *Journal of Geophysical Research: Space Physics*, 131, e2026JA035206. *https://doi.org/10.1029/2026JA035206*
 
