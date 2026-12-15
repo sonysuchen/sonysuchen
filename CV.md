@@ -17,6 +17,7 @@ Google Scholar: (https://scholar.google.com.br/citations?user=863GZT8AAAAJ&hl=pt
 |           | Instituto Nacional de Pesquisas Espaciais (INPE), São José dos Campos, SP, Brasil. |
 | 2019-2023 | **Doutorado em Geofísica Espacial (com período sanduíche no exterior)** |
 |           | Instituto Nacional de Pesquisas Espaciais (INPE), São José dos Campos, SP, Brasil. |
+| 09/2022-03/2023 | Leibniz Institute of Atmospheric Physics (IAP) at the University of Rostock, Kühlungsborn, MV, Alemanha. |
 
 ## 2. HISTÓRICO PROFISSIONAL / ACADÊMICO
 | Período   |	Instituição |
